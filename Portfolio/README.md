@@ -16,4 +16,3 @@ University of the Philippines Mindanao · First Semester, AY 2026–2027
 
 Labs 3 and 4 were completed with Khirsten Yllene Balos Tan and Miguel Tubo.
 
-To view the HTML exercises locally, download the folder and open an HTML file in a browser. Keep each stylesheet in the same folder as its matching HTML file.
